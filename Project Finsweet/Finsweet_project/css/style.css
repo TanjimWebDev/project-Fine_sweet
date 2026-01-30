@@ -1,0 +1,442 @@
+/* ===================common css */
+a{
+    text-decoration: none;
+}
+ul,ol{
+    list-style: none;
+}
+.box{
+    display: flex;
+}
+.title h2{
+  font-size: 48px;
+  color: #282938;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+}
+.title p{
+  font-size: 16px;
+  color: #282938;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  width: 406px;
+  margin: 15px 0px;
+}
+.title .titleani{
+    color: #2405F2;
+    margin-left: 0px;
+}
+
+/* ===================common css */
+/* ===========================
+ Navbar css start
+=========================== */
+nav {
+  background: #1C1E53;
+  padding: 16px 0px !important;
+}
+.navbar-nav{
+    column-gap: 32px;
+}
+.nav-item{
+
+}
+.nav-link{
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    font-size: 16px;
+    font-weight: 500;
+    color: #BBBBCB;
+     font-family: "Poppins", sans-serif;
+     transition: .5s;
+
+
+}
+.nav-item:hover .nav-link{
+    color: #fff;
+
+}
+.nav-btn {
+  background: transparent;
+  padding: 16px 48px;
+  border-radius: 41px;
+  border: 1px solid rgba(244, 246, 252, 0.2);
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  margin-left: 48px;
+  display: inline-block;
+}
+/* ===========================
+ Navbar css end
+=========================== */
+/* ===========================
+ Banner css start
+=========================== */
+.banner{
+    background: #1C1E53;
+    padding: 128px 0px;
+
+}
+.banner h1{
+    font-size: 54px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    line-height: 74px;
+}
+.banner p{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: rgba(255, 255, 255,0.70);
+    line-height: 28px;
+    width: 558px;
+    padding-top: 16px;
+}
+.banner-btn{
+     background: #FCD980;
+  padding: 16px 56px;
+  border-radius: 41px;
+  border: 1px solid transparent;
+  font-size: 16px;
+  color: #000;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  transition: .4s;
+  display: inline-block;
+  margin-top: 48px;
+ 
+
+}
+.banner-btn:hover{
+    border-color: #FCD980;
+    background: transparent;
+    color: #FCD980;
+
+}
+ .view-pricing{
+    margin-left: 30px;
+     font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+ .view-pricing i{
+    position: absolute;
+    top: 50%;
+    right: -25px;
+    transform: translateY(-50%);
+    transition: 0.4s;
+    opacity: 0;
+}
+ .view-pricing:hover i{
+     right: -50px;
+     opacity: 1;
+
+}
+/* ===========================
+ Banner css end
+=========================== */
+/* ===========================
+ Wrok css end
+=========================== */
+.work{
+    padding: 128px 0px;
+    background: #F4F6FC;
+}
+.work .work-box{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+
+.work .work-card{
+    width: 50%;
+}
+.work .work-card h4{
+   font-size: 32px;
+  color: #282938;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  padding-top: 16px;
+  padding-bottom: 8px;
+}
+.work .work-card p{
+   font-size: 16px;
+  color: #282938;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  width: 304px;
+}
+
+/* ===========================
+ Wrok css end
+=========================== */
+/* ===========================
+ Project css start
+=========================== */
+.project{
+    padding: 128px 0px;
+}
+.project .box{
+    justify-content: space-between;
+    align-items: center;
+}
+.project .project-ani{
+    color: #2c2076;
+    margin-left: 0px;
+
+}
+.project img:nth-child(2){
+    margin-top: 32px;
+}
+.project .image-box{
+    position: relative;
+    overflow: hidden;
+    
+}
+.project .image-box .overly{
+    width: 52%;
+    height: 100%;
+    background: rgba(28, 30, 83,0.6);
+    position: absolute;
+    top: 0;
+    left: -52%;
+    transition: .4s;
+    padding-top: 312px;
+    padding-left: 48px;
+    padding-right: 38px;
+    color: white;
+}
+
+.project .image-box:hover .overly{
+    left: 0%;
+   
+
+}
+/* ===========================
+ Project css end
+=========================== */
+/* ===========================
+ Feature css start
+=========================== */
+.feature{
+    padding: 128px 0px;
+    background: #F4F6FC;
+}
+.feature .title p{
+    text-align: center;
+    width: auto;
+}
+.feature .title h2{
+    text-align: center;
+    width: 630px;
+    margin: 0 auto;
+    margin-bottom: 100px;
+}
+.feature .card{
+    width: 100% !important;
+    padding: 58px 48px 48px 48px;
+    border: 0px;
+    border-radius: 0px;
+
+}
+.feature .card img{
+    width: 6%;
+}
+.feature .card .card-body{
+    padding: 0px !important;
+    
+}
+.feature .card .card-title{
+    font-size: 24px;
+    color: #282938;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    padding-top: 22px;
+    padding-bottom: 12px;
+
+}
+.feature .card .card-text{
+    font-size: 16px;
+    color: #282938;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+
+}
+/* ===========================
+ Feature css end
+=========================== */
+/* ===========================
+ Client css start
+=========================== */
+.client{
+    background: #F4F6FC;
+    padding: 128px;
+
+}
+.client .box{
+    column-gap: 14px;
+    padding-top: 48px;
+}
+.client .title h2{
+    font-size: 38px;
+    width: 327px;
+
+}
+.client h3{
+    font-size: 32px;
+    color: #282938;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+
+}
+.client .profile-image{
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 1px solid rgb(209, 205, 205);
+    
+    
+}
+.client .profile-image img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.client .profile-content h5{
+    font-size: 18px;
+    color: #282938;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+
+}
+.client .profile-content p{
+    font-size: 12px;
+    color: #282938;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+
+}
+/* ===========================
+ Client css start
+=========================== */
+.faq{
+    padding: 128px 0px;
+}
+.accordion-item{
+    border: 0px;
+}
+.accordion-button.collapsed{
+    background-color: transparent !important;
+    color: black !important;
+}
+.accordion-button{
+    background-color: transparent !important;
+     color: black !important;
+     font-size: 24px !important;
+     font-weight: 600;
+      font-family: "Poppins", sans-serif;
+      box-shadow: 0 0 0 transparent !important;
+    
+}
+.accordion-body{
+    border-bottom: 1px solid #ECECF1;
+    margin: 0px 82px;
+}
+.accordion-button span{
+    color: #2405F2;
+    margin-right: 59px;
+}
+.accordion-header{
+    padding: 20px 0px;
+    border-bottom: 1px solid #ECECF1;
+
+
+}
+.accordion-button::after {
+    background-image: none !important;
+    content: "+" !important;
+    transform:translateY(-40%)  rotate(0) !important;
+    
+    
+}
+
+.accordion-button:not(.collapsed)::after{
+    background-image: none !important;
+    content: "x" !important;
+    transform: translateY(-40%) rotate(0) !important;
+    
+
+}
+
+/* ================
+Contact part
+==================== */
+.contact{
+    margin-bottom: 60px;
+}
+.contact .row{
+    --bs-gutter-x: 0px !important;
+}
+.contact .row img{
+    width: 100%;
+}
+.contact-content{
+    background: #1C1E53;
+    width: 100%;
+    padding-top: 96px;
+    padding-left: 96px;
+    padding-right: 96px;
+    padding-bottom: 48px;
+}
+.contact .contact-content h4{
+    color: #fff;
+     font-size: 32px;
+     font-weight: 500;
+      font-family: "Poppins", sans-serif;
+
+
+}
+.contact .contact-content p{
+    color: #F4F6FC;
+     font-size: 16px;
+     font-weight: 500;
+      font-family: "Poppins", sans-serif;
+      padding-top: 8px;
+      padding-bottom: 48px;
+
+
+}
+.contact .contact-content input{
+    width: 100%;
+    padding: 18px 32px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.05);
+    margin-bottom: 16px;
+    color: white;
+}
+.contact .contact-content button{
+    width: 100%;
+    padding: 16px 0px;
+    background: #FCD980;
+    border-radius: 41px;
+    color: #1B1C2B;
+     font-size: 18px;
+     font-weight: 500;
+      font-family: "Poppins", sans-serif;
+      margin-top: 18px;
+      margin-bottom: 33px;
+
+}
+/* ================
+Contact part
+==================== */
+
+
+
+
+
